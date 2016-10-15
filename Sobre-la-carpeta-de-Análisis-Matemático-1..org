@@ -1,7 +1,0 @@
-La idea de la carpeta de ~análisis matemático 1~  es que en ella haya mínimo 3 documentos, que son los siguientes:
-
-1. Documento con TODO lo que se da en clase, es decir, los apuntes que tomes en clase del profesor pasarlos íntegramente a este documento, con Lemas, Teoremas y Proposiciones, sus demostraciones, ejemplos, etcétera. 
-
-2. Documento para Lemas, Teoremas y Proposiciones de la asignatura. Este documento sirve para tener los resultados a mano para realizar de forma sencilla los ejercicios sin tener que mirar en el documento grande.
-
-3. Documento para ir subiendo los ejercicios que va mandando el profesor y tener a mano una buena relación de ejercicios con soluciones.
