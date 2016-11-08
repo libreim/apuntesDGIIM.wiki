@@ -14,4 +14,4 @@ Ahora mismo lo más importante es *pasar apuntes a LaTeX, Markdown u Org*. Si no
 
 ### ¿Qué apuntes puedo pasar a LaTeX, Markdown u Org?
 
-En la [sección de *issues* del repositorio](github.com/libreim/apuntesDGIIM/issues) encontrarás una lista de cosas por hacer y completar.
+En la [sección de *issues* del repositorio](https://github.com/libreim/apuntesDGIIM/issues) encontrarás una lista de cosas por hacer y completar.
