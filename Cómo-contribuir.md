@@ -2,6 +2,10 @@ Para contribuir al repositorio de apuntes tienes dos opciones: mediante pull req
 
 ---
 
+Si tienes cualquier duda, puedes unirte al grupo de Telegram mediante el enlace https://t.me/joinchat/AAAAAAv03dS4Ouvt93u7Ow o contactar en el correo fjaviersaezm@gmail.com
+
+---
+
 Si quieres ser colaborador del repositorio, rellena [este](https://goo.gl/forms/IlZGdOXcHwSU4QS33) formulario y serás añadido con la mayor celeridad posible. También puedes contactar con cualquiera de los miembros del equipo y te añadiremos lo antes posible.
 
 ## ¿Qué formas de contribuir tengo?
