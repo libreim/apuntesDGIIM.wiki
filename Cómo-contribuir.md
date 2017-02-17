@@ -2,6 +2,10 @@ Para contribuir al repositorio de apuntes tienes dos opciones: mediante pull req
 
 ---
 
+¿No sabes usar LaTeX o Git/GitHub? Empieza con estas guías de LibreIM: [LaTeX](http://tux.ugr.es/libreim/blog/2015/03/14/latex/), [Git](http://tux.ugr.es/libreim/blog/2014/02/23/manualgit/).
+
+---
+
 Si tienes cualquier duda, puedes unirte al [grupo de Telegram](https://t.me/joinchat/AAAAAAv03dS4Ouvt93u7Ow) o contactar en el correo fjaviersaezm@gmail.com
 
 ---
