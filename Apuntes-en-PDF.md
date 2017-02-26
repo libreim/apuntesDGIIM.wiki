@@ -15,5 +15,5 @@
 * [Tema 1](https://github.com/libreim/apuntesDGIIM/tree/master/.out/%C3%81lgebra%20I/tema1.pdf)
 
 ## [Análisis Matemático II](https://github.com/libreim/apuntesDGIIM/tree/master/.out/An%C3%A1lisis%20Matem%C3%A1tico%20II)
-* [Apuntes completos](https://github.com/libreim/apuntesDGIIM/raw/master/.out/An%C3%A1lisis%20Matem%C3%A1tico%20II/apuntes.pdf)
+* [Apuntes (en construcción)](https://github.com/libreim/apuntesDGIIM/raw/master/.out/An%C3%A1lisis%20Matem%C3%A1tico%20II/apuntes.pdf)
 * [Ejercicios resueltos](https://github.com/libreim/apuntesDGIIM/raw/master/.out/An%C3%A1lisis%20Matem%C3%A1tico%20II/Ejercicios.pdf)
