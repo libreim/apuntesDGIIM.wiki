@@ -1,1 +1,1 @@
-Welcome to the apuntesDGIIM wiki!
+Esta es la *wiki* de apuntesDGIIM. Aquí encontrarás información relativa a la colaboración en los apuntes, la estructura, la guía de estilo o la compilación.
