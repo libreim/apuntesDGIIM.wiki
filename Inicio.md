@@ -1,1 +1,0 @@
-ApuntesDGIIM es un repositorio colaborativo de apuntes de las asignaturas del Doble Grado en Ingeniería Informática y Matemáticas de la UGR.
