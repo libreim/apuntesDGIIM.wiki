@@ -1,9 +1,0 @@
-La idea de la carpeta de ~Análisis Matemático I~  es que en ella haya mínimo 3 documentos, que son los siguientes:
-
-1. *apuntes.tex*: Documento con TODO lo que se da en clase, con Definiciones, Lemas, Teoremas y Proposiciones, sus demostraciones, ejemplos, etc. También se incluirán explicaciones de lo que se va haciendo en cada momento, y notas aclaratorias que sirvan para entender mejor el sentido de los conceptos que se manejan, así como la importancia de los resultados.
-
-2. *resultados.tex*: Documento para Definiciones, Lemas, Teoremas y Proposiciones de la asignatura. Este documento sirve para tener los principales resultados a mano para realizar de forma sencilla los ejercicios sin tener que mirar en el documento grande. No se incluyen demostraciones.
-
-3. *ejercicios.tex*: Documento para ir subiendo los ejercicios que va mandando el profesor y tener a mano una buena relación de ejercicios con soluciones. Se subirán aquí los ejercicios de carácter más práctico, o aquellos que por su naturaleza no tengan cabida en el archivo /apuntes.tex/.
-
-El estilo a emplear en los documentos puede consultarse en el apartado [[https://github.com/libreim/apuntesDGIIM/wiki/Estilo][Estilo]] de esta misma Wiki.
