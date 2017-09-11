@@ -1,0 +1,3 @@
+Si hay alguna asignatura que no tiene su carpeta de apuntes en el repositorio, puedes crearla fácilmente. Para ello crea una nueva carpeta con las siglas de la asignatura en **mayúscula**. Copia ahora los archivos que se encuentran en la carpeta `/Recursos/plantilla-` correspondiente según se trate de una asignatura de Matemáticas o de Informática.
+
+Una vez que la carpeta esté creada y los archivos copiados debes cambiar el nombre del archivo `asignatura.tex` por las siglas de la asignatura en **minúscula**. Finalmente, debes configurar `config.sty` rellenando el nombre y los colores que le correspondan a esa asignatura.
