@@ -20,8 +20,9 @@ La siguiente tabla resume la compatibilidad de los apuntes con distintas version
 | `pandoc` 1.x | :x: | :x: |
 | `pandoc` 2.7.x | :x: | :heavy_check_mark: |
 
+## Compilación
 
-## Compilación manual de una asignatura
+### De una sola asignatura
 
 El `Makefile` define automáticamente un objetivo para cada asignatura cuyos apuntes siguen la [estructura](https://github.com/libreim/apuntesDGIIM/wiki/Estructura-de-los-apuntes) soportada.
 
@@ -29,21 +30,27 @@ Para compilar una asignatura con nombre `asignatura` (en **minúsculas**) la ord
 ```shell
 make asignatura
 ```
-
 El archivo compilado (de nombre `asignatura.pdf`) se produce por defecto en la carpeta `.out/`. 
-Podemos modificar el nombre de la carpeta de salida mediante la variable `OUT`.
-Por ejemplo, para obtener el pdf en la carpeta raiz, haríamos
-```shell
-make OUT=. asignatura
-```
 
-## Compilación de todas las asignaturas
+### De todas las asignaturas
 
 Podemos obtener un `.tar.gz` con todos los apuntes con el objetivo por defecto de `make`, esto es, ejecutando
 ```shell
 make
 ```
 
-El nombre del archivo puede modificarse con la variable `TARGET`.
-La carpeta de salida puede modificarse de la misma forma que en el caso de compilación individual.
+### Variables de Makefile
+
+Pueden pasarse como argumentos distintas variables para personalizar el proceso de compilación.
+Las variables disponibles actualmente son:
+
+- `OUT`: carpeta de salida
+- `TARGET`: Nombre del `.tar.gz` que contiene todos los apuntes
+- `TEX_TEMPLATE`: Plantilla de apuntes basados en LaTeX (apuntes de matemáticas)
+- `MD_TEMPLATE`: Plantilla de apuntes basados en Markdown (apuntes de informática)
+
+Por ejemplo, si queremos compilar la asignatura Sistemas Operativos (`so`) con la plantilla `mi_plantilla.tex` y queremos que se genere en la carpeta raíz ejecutaríamos
+```shell
+make MD_TEMPLATE=mi_plantilla.tex OUT=. so
+```
 
