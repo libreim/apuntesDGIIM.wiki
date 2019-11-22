@@ -48,6 +48,7 @@ Las variables disponibles actualmente son:
 - `TARGET`: Nombre del `.tar.gz` que contiene todos los apuntes
 - `TEX_TEMPLATE`: Plantilla de apuntes basados en LaTeX (apuntes de matemáticas)
 - `MD_TEMPLATE`: Plantilla de apuntes basados en Markdown (apuntes de informática)
+- `CONT`: Si es `true` activa la compilación continua para apuntes de matemáticas
 
 Por ejemplo, si queremos compilar la asignatura Sistemas Operativos (`so`) con la plantilla `mi_plantilla.tex` y queremos que se genere en la carpeta raíz ejecutaríamos
 ```shell
