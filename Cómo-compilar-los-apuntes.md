@@ -19,6 +19,7 @@ La siguiente tabla resume la compatibilidad de los apuntes con distintas version
 |--------------|--------------|--------------------|
 | `pandoc` 1.x | :x: | :x: |
 | `pandoc` 2.7.x | :x: | :heavy_check_mark: |
+| `pandoc` 2.8.x | :x: | :heavy_check_mark: |
 
 ## Compilación
 
